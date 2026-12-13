@@ -1,6 +1,12 @@
 package com.campusmate.storage;
 
+import com.campusmate.json.Json;
+import com.campusmate.json.JsonObject;
 import com.campusmate.model.*;
+import java.io.InputStream;
+import java.nio.charset.StandardCharsets;
+import java.util.HashMap;
+import java.util.Map;
 import com.campusmate.model.enums.*;
 import com.campusmate.repository.Repositories;
 import com.campusmate.security.PasswordHasher;
@@ -193,6 +199,87 @@ public class DemoDataSeeder {
         rem.setUserId(main.getId()); rem.setTitle("Buy a new notebook for DS lab");
         rem.setCategory(ReminderCategory.PERSONAL); rem.setDueAt(today.plusDays(1).atTime(18, 0));
         r.reminders.save(rem);
+
+        seedDiuCseRoutine(cse, current);
+    }
+
+    private void seedDiuCseRoutine(Department cse, Semester current) {
+        try (InputStream in = DemoDataSeeder.class.getResourceAsStream("/diu-cse-fall-2026.json")) {
+            if (in == null) return;
+            JsonObject root = Json.parseObject(new String(in.readAllBytes(), StandardCharsets.UTF_8));
+            List<JsonObject> items = root.getObjectList("courses");
+            if (items.isEmpty()) return;
+
+            List<User> allUsers = new ArrayList<>(r.users.findAll());
+            Map<String, Teacher> byCode = new HashMap<>();
+            for (User u : allUsers) {
+                if (u instanceof Teacher) {
+                    Teacher t = (Teacher) u;
+                    if (t.getEmployeeId() != null) byCode.put(t.getEmployeeId().toUpperCase(), t);
+                }
+            }
+            Teacher fallback = byCode.values().stream().findFirst().orElse(null);
+            String pwHash = hasher.hash("teacher123");
+            int addedUsers = 0;
+            for (JsonObject item : items) {
+                String inst = item.getString("instructor", "").trim().toUpperCase();
+                if (!inst.isEmpty() && !byCode.containsKey(inst)) {
+                    Teacher t = new Teacher();
+                    t.setId("TCH-" + inst);
+                    t.setUsername(inst.toLowerCase());
+                    t.setPasswordHash(pwHash);
+                    t.setFullName(inst + " (DIU CSE)");
+                    t.setEmail(inst.toLowerCase() + "@diu.edu.bd");
+                    t.setEmployeeId(inst);
+                    t.setDesignation("Faculty Member");
+                    t.setDepartmentId(cse.getId());
+                    t.setOffice("DIU Smart City");
+                    allUsers.add(t);
+                    byCode.put(inst, t);
+                    addedUsers++;
+                }
+            }
+            if (addedUsers > 0) r.users.saveAll(allUsers);
+
+            List<Course> allCourses = new ArrayList<>(r.courses.findAll());
+            int idx = 1;
+            for (JsonObject item : items) {
+                String code = item.getString("code");
+                String sec = item.getString("section", "A");
+                String inst = item.getString("instructor", "").trim().toUpperCase();
+                Teacher t = byCode.getOrDefault(inst, fallback);
+                List<ClassSlot> slots = new ArrayList<>();
+                boolean hasLab = false;
+                for (JsonObject sl : item.getObjectList("slots")) {
+                    ClassSlot cs = new ClassSlot(
+                            DayOfWeek.valueOf(sl.getString("day")),
+                            LocalTime.parse(sl.getString("start")),
+                            LocalTime.parse(sl.getString("end")),
+                            sl.getString("room", ""));
+                    if (cs.getRoom().contains("LAB") || java.time.Duration.between(cs.getStart(), cs.getEnd()).toMinutes() >= 150) {
+                        hasLab = true;
+                    }
+                    slots.add(cs);
+                }
+                Course c = new Course();
+                c.setId("DIU-" + idx++);
+                c.setCode(code);
+                c.setTitle(code + (hasLab ? " (Lab)" : "") + " · " + sec);
+                c.setCredits(hasLab ? 1.5 : 3.0);
+                c.setDepartmentId(cse.getId());
+                c.setSemesterId(current.getId());
+                c.setTeacherId(t != null ? t.getId() : null);
+                c.setSection(sec);
+                c.setCapacity(50);
+                c.setPolicy(EnrollmentPolicy.OPEN);
+                c.setDescription("DIU CSE Fall 2026 · Section " + sec + (inst.isEmpty() ? "" : " · Instructor " + inst));
+                c.setSlots(slots);
+                allCourses.add(c);
+            }
+            r.courses.saveAll(allCourses);
+        } catch (Exception e) {
+            System.err.println("Could not seed DIU CSE routine: " + e.getMessage());
+        }
     }
 
     // ------------------------------------------------------------- helpers

@@ -60,9 +60,14 @@ public class AdminController extends Controller {
         r.get("/api/admin/routine", ctx -> {
             var cur = app.courses.currentSemester();
             String sem = ctx.query("semesterId", cur == null ? "" : cur.getId());
-            List<Course> list = app.repos.courses.findWhere(c -> sem.equals(c.getSemesterId()));
-            List<JsonObject> rows = app.courses.routine(list);
-            return JsonObject.of("rows", rows, "clashes", roomClashes(list));
+            List<Course> allInSem = app.repos.courses.findWhere(c -> sem.equals(c.getSemesterId()));
+            List<String> sections = allInSem.stream().map(Course::getSection)
+                    .filter(sec -> sec != null && !sec.isBlank()).distinct().sorted().collect(Collectors.toList());
+            String sec = ctx.query("section", sections.contains("72-T") ? "72-T" : (sections.isEmpty() ? "" : sections.get(0)));
+            List<Course> filtered = "ALL".equalsIgnoreCase(sec) || sec.isBlank() ? allInSem
+                    : allInSem.stream().filter(c -> sec.equalsIgnoreCase(c.getSection())).collect(Collectors.toList());
+            List<JsonObject> rows = app.courses.routine(filtered);
+            return JsonObject.of("rows", rows, "clashes", roomClashes(allInSem), "sections", sections, "selectedSection", sec);
         }, A);
 
         // ---- enrollments

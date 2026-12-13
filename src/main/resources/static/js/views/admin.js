@@ -215,7 +215,15 @@ async function courses(ctx) {
 }
 
 async function routine(ctx) {
-  const d = await api.get('/api/admin/routine');
+  const sec = ctx.query.section || '';
+  const d = await api.get('/api/admin/routine' + (sec ? `?section=${encodeURIComponent(sec)}` : ''));
+  const secs = d.sections || [];
+  if (secs.length) {
+    ctx.actions.innerHTML = `<select aria-label="Section" data-sec>${secs.map((s) => `<option value="${esc(s)}" ${s === d.selectedSection ? 'selected' : ''}>Section ${esc(s)}</option>`).join('')}<option value="ALL" ${d.selectedSection === 'ALL' ? 'selected' : ''}>All sections</option></select>`;
+    ctx.actions.querySelector('[data-sec]').addEventListener('change', (e) => {
+      window.location.hash = `#/admin/routine?section=${encodeURIComponent(e.target.value)}`;
+    });
+  }
   ctx.body.innerHTML = `${d.clashes.length ? `<div class="alert warn"><b>Room clashes found:</b><ul>${d.clashes.map((c) => `<li>${esc(c.room)} on ${esc(titleCase(c.day))}: ${esc(c.courses)}</li>`).join('')}</ul></div>` : '<div class="alert info">No room clashes in the current semester.</div>'}
   ${routineGrid(d.rows)}<p class="muted" style="margin-top:12px">Edit class times from Courses.</p>`;
 }
