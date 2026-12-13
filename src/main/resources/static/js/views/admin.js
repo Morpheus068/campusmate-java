@@ -215,7 +215,7 @@ async function courses(ctx) {
 }
 
 async function routine(ctx) {
-  const sec = ctx.query.section || '';
+  const sec = ctx.params.get('section') || '';
   const d = await api.get('/api/admin/routine' + (sec ? `?section=${encodeURIComponent(sec)}` : ''));
   const secs = d.sections || [];
   if (secs.length) {
