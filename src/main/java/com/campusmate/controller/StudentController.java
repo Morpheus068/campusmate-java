@@ -6,7 +6,10 @@ import com.campusmate.model.Course;
 import com.campusmate.model.Enrollment;
 import com.campusmate.model.Student;
 import com.campusmate.model.enums.Role;
+import com.campusmate.model.Course;
 import com.campusmate.web.Router;
+import java.util.List;
+import java.util.stream.Collectors;
 import java.util.List;
 
 /** All /api/student/** endpoints plus the course catalogue. Only STUDENT role. */
@@ -50,7 +53,18 @@ public class StudentController extends Controller {
                 app.assignments.updateProgress(ctx.student(), ctx.param("id"), ctx.json()).toApiJson()), S);
         r.get("/api/student/results", ctx -> JsonObject.of("transcript", app.results.transcript(ctx.student()),
                 "current", app.marks.publishedForStudent(ctx.student())), S);
-        r.get("/api/student/routine", ctx -> app.courses.routine(app.courses.enrolledCourses(ctx.student().getId())), S);
+        r.get("/api/student/routine", ctx -> {
+            var cur = app.courses.currentSemester();
+            String sem = cur == null ? "" : cur.getId();
+            List<Course> allInSem = app.repos.courses.findWhere(c -> sem.equals(c.getSemesterId()));
+            List<String> sections = allInSem.stream().map(Course::getSection)
+                    .filter(sec -> sec != null && !sec.isBlank()).distinct().sorted().collect(Collectors.toList());
+            String sec = ctx.query("section", "");
+            List<Course> target = (sec.isBlank() || "MY".equalsIgnoreCase(sec))
+                    ? app.courses.enrolledCourses(ctx.student().getId())
+                    : allInSem.stream().filter(c -> sec.equalsIgnoreCase(c.getSection())).collect(Collectors.toList());
+            return JsonObject.of("rows", app.courses.routine(target), "sections", sections, "selectedSection", sec.isBlank() ? "MY" : sec);
+        }, S);
 
         r.post("/api/student/cgpa/simulate", ctx -> app.planner.simulate(ctx.student(), ctx.json()), S);
         r.get("/api/student/cgpa/plans", ctx -> app.planner.plans(ctx.student()), S);

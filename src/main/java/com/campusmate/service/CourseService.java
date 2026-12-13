@@ -124,9 +124,10 @@ public class CourseService {
         Semester cur = currentSemester();
         String q = query == null ? "" : query.toLowerCase().trim();
         List<Course> list = repos.courses.findWhere(c -> (cur == null || cur.getId().equals(c.getSemesterId()))
-                && (q.isEmpty() || (c.getCode() + " " + c.getTitle() + " " + c.getDescription()).toLowerCase().contains(q))
+                && (q.isEmpty() || (c.getCode() + " " + c.getTitle() + " " + c.getSection() + " " + c.getDescription()).toLowerCase().contains(q))
                 && (departmentId == null || departmentId.isBlank() || departmentId.equals(c.getDepartmentId()))
                 && (policy == null || policy.isBlank() || c.getPolicy().name().equalsIgnoreCase(policy)));
+        if (list.size() > 40) list = new ArrayList<>(list.subList(0, 40));
         return views(list);
     }
 

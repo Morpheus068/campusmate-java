@@ -137,8 +137,23 @@ async function courses(ctx) {
 
 // ---------------------------------------------------------------- routine / attendance
 async function routine(ctx) {
-  const rows = await api.get('/api/student/routine');
-  ctx.body.innerHTML = routineGrid(rows);
+  const sec = ctx.params.get('section') || '';
+  const d = await api.get('/api/student/routine' + (sec ? `?section=${encodeURIComponent(sec)}` : ''));
+  const secs = d.sections || [];
+  ctx.actions.innerHTML = `<div class="row" style="gap:8px;flex-wrap:wrap">
+    <input type="search" list="stu-sec-list" placeholder="Search batch/section (e.g. 72-T)" value="${d.selectedSection === 'MY' ? '' : esc(d.selectedSection || '')}" style="min-width:220px" data-sec-input>
+    <datalist id="stu-sec-list">${secs.map((s) => `<option value="${esc(s)}">`).join('')}</datalist>
+    <select aria-label="Section" data-sec-sel>
+      <option value="MY" ${d.selectedSection === 'MY' ? 'selected' : ''}>My enrolled courses</option>
+      ${secs.map((s) => `<option value="${esc(s)}" ${s === d.selectedSection ? 'selected' : ''}>Section ${esc(s)}</option>`).join('')}
+    </select>
+  </div>`;
+  const go = (val) => { window.location.hash = `#/student/routine?section=${encodeURIComponent(val || 'MY')}`; };
+  ctx.actions.querySelector('[data-sec-sel]').addEventListener('change', (e) => go(e.target.value));
+  const inp = ctx.actions.querySelector('[data-sec-input]');
+  inp.addEventListener('change', (e) => { if (e.target.value.trim()) go(e.target.value.trim()); });
+  inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); go(inp.value.trim() || 'MY'); } });
+  ctx.body.innerHTML = routineGrid(d.rows || []);
 }
 
 async function attendance(ctx) {
