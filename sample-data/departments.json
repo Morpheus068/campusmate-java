@@ -1,0 +1,26 @@
+[
+  {
+    "id": "DEP-0001",
+    "code": "CSE",
+    "name": "Computer Science and Engineering",
+    "faculty": "Faculty of Science and Engineering",
+    "createdAt": "2026-12-13T19:55:17",
+    "updatedAt": "2026-12-13T19:55:17"
+  },
+  {
+    "id": "DEP-0002",
+    "code": "EEE",
+    "name": "Electrical and Electronic Engineering",
+    "faculty": "Faculty of Science and Engineering",
+    "createdAt": "2026-12-13T19:55:17",
+    "updatedAt": "2026-12-13T19:55:17"
+  },
+  {
+    "id": "DEP-0003",
+    "code": "BBA",
+    "name": "Business Administration",
+    "faculty": "Faculty of Business",
+    "createdAt": "2026-12-13T19:55:17",
+    "updatedAt": "2026-12-13T19:55:17"
+  }
+]

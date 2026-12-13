@@ -1,0 +1,24 @@
+[
+  {
+    "id": "SEM-0001",
+    "name": "Spring 2026",
+    "startDate": "2026-02-13",
+    "endDate": "2026-06-13",
+    "current": false,
+    "enrollmentStart": "2026-01-30",
+    "enrollmentEnd": "2026-02-27",
+    "createdAt": "2026-12-13T19:55:17",
+    "updatedAt": "2026-12-13T19:55:17"
+  },
+  {
+    "id": "SEM-0002",
+    "name": "Fall 2026",
+    "startDate": "2026-09-13",
+    "endDate": "2027-01-13",
+    "current": true,
+    "enrollmentStart": "2026-11-23",
+    "enrollmentEnd": "2027-01-12",
+    "createdAt": "2026-12-13T19:55:17",
+    "updatedAt": "2026-12-13T19:55:17"
+  }
+]

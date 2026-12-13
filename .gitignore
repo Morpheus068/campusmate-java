@@ -1,0 +1,21 @@
+# build output
+target/
+out/
+sources.txt
+*.class
+
+# secrets
+.env
+
+# runtime data (created automatically on first run)
+data/
+backups/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store

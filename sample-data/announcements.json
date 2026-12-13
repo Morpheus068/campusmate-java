@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ANN-0001",
+    "title": "Midterm examination schedule published",
+    "body": "The midterm routine for Fall 2026 is now available. Check the Examinations page for dates, times and rooms.",
+    "scope": "UNIVERSITY",
+    "targetId": null,
+    "authorId": null,
+    "authorName": "Registrar Office",
+    "pinned": true,
+    "important": true,
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ANN-0002",
+    "title": "Inter-university programming contest",
+    "body": "Registration for the CSE programming contest is open until next Thursday. Teams of three. Contact the CSE club.",
+    "scope": "DEPARTMENT",
+    "targetId": "DEP-0001",
+    "authorId": null,
+    "authorName": "Registrar Office",
+    "pinned": false,
+    "important": false,
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ANN-0003",
+    "title": "Bring your laptop to OOP class",
+    "body": "From next week we will code live in class. Please install JDK 17 and an IDE (IntelliJ IDEA or VS Code).",
+    "scope": "COURSE",
+    "targetId": "CRS-0008",
+    "authorId": "USR-0003",
+    "authorName": "Nusrat Sultana",
+    "pinned": false,
+    "important": false,
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ANN-0004",
+    "title": "Library hours extended",
+    "body": "During the exam period the central library is open until 10 PM.",
+    "scope": "UNIVERSITY",
+    "targetId": null,
+    "authorId": null,
+    "authorName": "Registrar Office",
+    "pinned": false,
+    "important": false,
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  }
+]

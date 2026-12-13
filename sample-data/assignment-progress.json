@@ -1,0 +1,22 @@
+[
+  {
+    "id": "APG-0001",
+    "assignmentId": "ASG-0001",
+    "studentId": "USR-0006",
+    "status": "IN_PROGRESS",
+    "submissionText": null,
+    "submittedAt": null,
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "APG-0002",
+    "assignmentId": "ASG-0004",
+    "studentId": "USR-0006",
+    "status": "SUBMITTED",
+    "submissionText": "https://docs.example.com/tanvir-report-draft",
+    "submittedAt": "2026-12-10T19:55:18.162189882",
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  }
+]

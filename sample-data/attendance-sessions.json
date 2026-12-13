@@ -1,0 +1,1028 @@
+[
+  {
+    "id": "ATT-0001",
+    "courseId": "CRS-0006",
+    "date": "2026-11-01",
+    "topic": "Lecture 1",
+    "takenBy": "USR-0002",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0002",
+    "courseId": "CRS-0006",
+    "date": "2026-11-03",
+    "topic": "Lecture 2",
+    "takenBy": "USR-0002",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "ABSENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0003",
+    "courseId": "CRS-0006",
+    "date": "2026-11-08",
+    "topic": "Lecture 3",
+    "takenBy": "USR-0002",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "ABSENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0004",
+    "courseId": "CRS-0006",
+    "date": "2026-11-10",
+    "topic": "Lecture 4",
+    "takenBy": "USR-0002",
+    "records": {
+      "USR-0006": "ABSENT",
+      "USR-0007": "ABSENT",
+      "USR-0008": "ABSENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "ABSENT",
+      "USR-0012": "ABSENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0005",
+    "courseId": "CRS-0006",
+    "date": "2026-11-15",
+    "topic": "Lecture 5",
+    "takenBy": "USR-0002",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "EXCUSED",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "ABSENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0006",
+    "courseId": "CRS-0006",
+    "date": "2026-11-17",
+    "topic": "Lecture 6",
+    "takenBy": "USR-0002",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "ABSENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "ABSENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0007",
+    "courseId": "CRS-0006",
+    "date": "2026-11-22",
+    "topic": "Lecture 7",
+    "takenBy": "USR-0002",
+    "records": {
+      "USR-0006": "ABSENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "ABSENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "ABSENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0008",
+    "courseId": "CRS-0006",
+    "date": "2026-11-24",
+    "topic": "Lecture 8",
+    "takenBy": "USR-0002",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0009",
+    "courseId": "CRS-0006",
+    "date": "2026-11-29",
+    "topic": "Lecture 9",
+    "takenBy": "USR-0002",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0010",
+    "courseId": "CRS-0006",
+    "date": "2026-12-01",
+    "topic": "Lecture 10",
+    "takenBy": "USR-0002",
+    "records": {
+      "USR-0006": "ABSENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "ABSENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0011",
+    "courseId": "CRS-0006",
+    "date": "2026-12-06",
+    "topic": "Lecture 11",
+    "takenBy": "USR-0002",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0012",
+    "courseId": "CRS-0006",
+    "date": "2026-12-08",
+    "topic": "Lecture 12",
+    "takenBy": "USR-0002",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0013",
+    "courseId": "CRS-0007",
+    "date": "2026-11-04",
+    "topic": "Lecture 1",
+    "takenBy": "USR-0002",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0014",
+    "courseId": "CRS-0007",
+    "date": "2026-11-11",
+    "topic": "Lecture 2",
+    "takenBy": "USR-0002",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "ABSENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0015",
+    "courseId": "CRS-0007",
+    "date": "2026-11-18",
+    "topic": "Lecture 3",
+    "takenBy": "USR-0002",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "LATE",
+      "USR-0009": "ABSENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0016",
+    "courseId": "CRS-0007",
+    "date": "2026-11-25",
+    "topic": "Lecture 4",
+    "takenBy": "USR-0002",
+    "records": {
+      "USR-0006": "LATE",
+      "USR-0007": "ABSENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0017",
+    "courseId": "CRS-0007",
+    "date": "2026-12-02",
+    "topic": "Lecture 5",
+    "takenBy": "USR-0002",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "ABSENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "LATE"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0018",
+    "courseId": "CRS-0007",
+    "date": "2026-12-09",
+    "topic": "Lecture 6",
+    "takenBy": "USR-0002",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "ABSENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "ABSENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "ABSENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0019",
+    "courseId": "CRS-0008",
+    "date": "2026-11-01",
+    "topic": "Lecture 1",
+    "takenBy": "USR-0003",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "EXCUSED",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "ABSENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "ABSENT",
+      "USR-0013": "ABSENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0020",
+    "courseId": "CRS-0008",
+    "date": "2026-11-03",
+    "topic": "Lecture 2",
+    "takenBy": "USR-0003",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "ABSENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "ABSENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0021",
+    "courseId": "CRS-0008",
+    "date": "2026-11-08",
+    "topic": "Lecture 3",
+    "takenBy": "USR-0003",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "ABSENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "ABSENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0022",
+    "courseId": "CRS-0008",
+    "date": "2026-11-10",
+    "topic": "Lecture 4",
+    "takenBy": "USR-0003",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "LATE",
+      "USR-0008": "PRESENT",
+      "USR-0009": "ABSENT",
+      "USR-0010": "ABSENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "ABSENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0023",
+    "courseId": "CRS-0008",
+    "date": "2026-11-15",
+    "topic": "Lecture 5",
+    "takenBy": "USR-0003",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "LATE",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "LATE",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0024",
+    "courseId": "CRS-0008",
+    "date": "2026-11-17",
+    "topic": "Lecture 6",
+    "takenBy": "USR-0003",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "ABSENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "ABSENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0025",
+    "courseId": "CRS-0008",
+    "date": "2026-11-22",
+    "topic": "Lecture 7",
+    "takenBy": "USR-0003",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "ABSENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "ABSENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0026",
+    "courseId": "CRS-0008",
+    "date": "2026-11-24",
+    "topic": "Lecture 8",
+    "takenBy": "USR-0003",
+    "records": {
+      "USR-0006": "LATE",
+      "USR-0007": "EXCUSED",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "ABSENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "ABSENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0027",
+    "courseId": "CRS-0008",
+    "date": "2026-11-29",
+    "topic": "Lecture 9",
+    "takenBy": "USR-0003",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "ABSENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "LATE",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "ABSENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0028",
+    "courseId": "CRS-0008",
+    "date": "2026-12-01",
+    "topic": "Lecture 10",
+    "takenBy": "USR-0003",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0029",
+    "courseId": "CRS-0008",
+    "date": "2026-12-06",
+    "topic": "Lecture 11",
+    "takenBy": "USR-0003",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "ABSENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "ABSENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0030",
+    "courseId": "CRS-0008",
+    "date": "2026-12-08",
+    "topic": "Lecture 12",
+    "takenBy": "USR-0003",
+    "records": {
+      "USR-0006": "EXCUSED",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "EXCUSED",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0031",
+    "courseId": "CRS-0009",
+    "date": "2026-11-05",
+    "topic": "Lecture 1",
+    "takenBy": "USR-0003",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "ABSENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "ABSENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0032",
+    "courseId": "CRS-0009",
+    "date": "2026-11-12",
+    "topic": "Lecture 2",
+    "takenBy": "USR-0003",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "ABSENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "LATE",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0033",
+    "courseId": "CRS-0009",
+    "date": "2026-11-19",
+    "topic": "Lecture 3",
+    "takenBy": "USR-0003",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "ABSENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "ABSENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0034",
+    "courseId": "CRS-0009",
+    "date": "2026-11-26",
+    "topic": "Lecture 4",
+    "takenBy": "USR-0003",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0035",
+    "courseId": "CRS-0009",
+    "date": "2026-12-03",
+    "topic": "Lecture 5",
+    "takenBy": "USR-0003",
+    "records": {
+      "USR-0006": "LATE",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "ABSENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0036",
+    "courseId": "CRS-0009",
+    "date": "2026-12-10",
+    "topic": "Lecture 6",
+    "takenBy": "USR-0003",
+    "records": {
+      "USR-0006": "LATE",
+      "USR-0007": "PRESENT",
+      "USR-0008": "ABSENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "ABSENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "LATE"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0037",
+    "courseId": "CRS-0010",
+    "date": "2026-11-02",
+    "topic": "Lecture 1",
+    "takenBy": "USR-0004",
+    "records": {
+      "USR-0006": "ABSENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "ABSENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "ABSENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0038",
+    "courseId": "CRS-0010",
+    "date": "2026-11-04",
+    "topic": "Lecture 2",
+    "takenBy": "USR-0004",
+    "records": {
+      "USR-0006": "EXCUSED",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "EXCUSED",
+      "USR-0010": "PRESENT",
+      "USR-0011": "ABSENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0039",
+    "courseId": "CRS-0010",
+    "date": "2026-11-09",
+    "topic": "Lecture 3",
+    "takenBy": "USR-0004",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "ABSENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0040",
+    "courseId": "CRS-0010",
+    "date": "2026-11-11",
+    "topic": "Lecture 4",
+    "takenBy": "USR-0004",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0041",
+    "courseId": "CRS-0010",
+    "date": "2026-11-16",
+    "topic": "Lecture 5",
+    "takenBy": "USR-0004",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "LATE",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0042",
+    "courseId": "CRS-0010",
+    "date": "2026-11-18",
+    "topic": "Lecture 6",
+    "takenBy": "USR-0004",
+    "records": {
+      "USR-0006": "ABSENT",
+      "USR-0007": "LATE",
+      "USR-0008": "ABSENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "LATE",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0043",
+    "courseId": "CRS-0010",
+    "date": "2026-11-23",
+    "topic": "Lecture 7",
+    "takenBy": "USR-0004",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "ABSENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "ABSENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "ABSENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0044",
+    "courseId": "CRS-0010",
+    "date": "2026-11-25",
+    "topic": "Lecture 8",
+    "takenBy": "USR-0004",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "ABSENT",
+      "USR-0008": "ABSENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0045",
+    "courseId": "CRS-0010",
+    "date": "2026-11-30",
+    "topic": "Lecture 9",
+    "takenBy": "USR-0004",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "ABSENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0046",
+    "courseId": "CRS-0010",
+    "date": "2026-12-02",
+    "topic": "Lecture 10",
+    "takenBy": "USR-0004",
+    "records": {
+      "USR-0006": "ABSENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0047",
+    "courseId": "CRS-0010",
+    "date": "2026-12-07",
+    "topic": "Lecture 11",
+    "takenBy": "USR-0004",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "ABSENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "ABSENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0048",
+    "courseId": "CRS-0010",
+    "date": "2026-12-09",
+    "topic": "Lecture 12",
+    "takenBy": "USR-0004",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "ABSENT",
+      "USR-0013": "ABSENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0049",
+    "courseId": "CRS-0011",
+    "date": "2026-11-02",
+    "topic": "Lecture 1",
+    "takenBy": "USR-0005",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "ABSENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0050",
+    "courseId": "CRS-0011",
+    "date": "2026-11-09",
+    "topic": "Lecture 2",
+    "takenBy": "USR-0005",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "EXCUSED",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0051",
+    "courseId": "CRS-0011",
+    "date": "2026-11-16",
+    "topic": "Lecture 3",
+    "takenBy": "USR-0005",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "ABSENT",
+      "USR-0009": "EXCUSED",
+      "USR-0010": "ABSENT",
+      "USR-0011": "ABSENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0052",
+    "courseId": "CRS-0011",
+    "date": "2026-11-23",
+    "topic": "Lecture 4",
+    "takenBy": "USR-0005",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "PRESENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "ABSENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0053",
+    "courseId": "CRS-0011",
+    "date": "2026-11-30",
+    "topic": "Lecture 5",
+    "takenBy": "USR-0005",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "PRESENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "LATE",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ATT-0054",
+    "courseId": "CRS-0011",
+    "date": "2026-12-07",
+    "topic": "Lecture 6",
+    "takenBy": "USR-0005",
+    "records": {
+      "USR-0006": "PRESENT",
+      "USR-0007": "ABSENT",
+      "USR-0008": "PRESENT",
+      "USR-0009": "PRESENT",
+      "USR-0010": "ABSENT",
+      "USR-0011": "PRESENT",
+      "USR-0012": "PRESENT",
+      "USR-0013": "PRESENT"
+    },
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  }
+]
