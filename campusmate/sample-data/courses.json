@@ -1,0 +1,384 @@
+[
+  {
+    "id": "CRS-0001",
+    "code": "CSE-111",
+    "title": "Structured Programming",
+    "description": "Programming in C: control flow, functions, arrays, pointers.",
+    "credits": 3.0,
+    "departmentId": "DEP-0001",
+    "semesterId": "SEM-0001",
+    "teacherId": "USR-0002",
+    "section": "A",
+    "capacity": 40,
+    "policy": "CLOSED",
+    "prerequisites": [],
+    "slots": [],
+    "createdAt": "2026-12-13T19:55:17",
+    "updatedAt": "2026-12-13T19:55:17"
+  },
+  {
+    "id": "CRS-0002",
+    "code": "CSE-112",
+    "title": "Structured Programming Lab",
+    "description": "Hands-on C programming lab.",
+    "credits": 1.5,
+    "departmentId": "DEP-0001",
+    "semesterId": "SEM-0001",
+    "teacherId": "USR-0002",
+    "section": "A",
+    "capacity": 40,
+    "policy": "CLOSED",
+    "prerequisites": [],
+    "slots": [],
+    "createdAt": "2026-12-13T19:55:17",
+    "updatedAt": "2026-12-13T19:55:17"
+  },
+  {
+    "id": "CRS-0003",
+    "code": "MAT-111",
+    "title": "Differential and Integral Calculus",
+    "description": "Limits, derivatives, integrals and applications.",
+    "credits": 3.0,
+    "departmentId": "DEP-0001",
+    "semesterId": "SEM-0001",
+    "teacherId": "USR-0004",
+    "section": "A",
+    "capacity": 40,
+    "policy": "CLOSED",
+    "prerequisites": [],
+    "slots": [],
+    "createdAt": "2026-12-13T19:55:17",
+    "updatedAt": "2026-12-13T19:55:17"
+  },
+  {
+    "id": "CRS-0004",
+    "code": "ENG-101",
+    "title": "English Composition",
+    "description": "Academic reading and writing skills.",
+    "credits": 3.0,
+    "departmentId": "DEP-0001",
+    "semesterId": "SEM-0001",
+    "teacherId": "USR-0005",
+    "section": "A",
+    "capacity": 40,
+    "policy": "CLOSED",
+    "prerequisites": [],
+    "slots": [],
+    "createdAt": "2026-12-13T19:55:17",
+    "updatedAt": "2026-12-13T19:55:17"
+  },
+  {
+    "id": "CRS-0005",
+    "code": "PHY-111",
+    "title": "Physics I",
+    "description": "Mechanics, waves and thermodynamics.",
+    "credits": 3.0,
+    "departmentId": "DEP-0001",
+    "semesterId": "SEM-0001",
+    "teacherId": "USR-0004",
+    "section": "A",
+    "capacity": 40,
+    "policy": "CLOSED",
+    "prerequisites": [],
+    "slots": [],
+    "createdAt": "2026-12-13T19:55:17",
+    "updatedAt": "2026-12-13T19:55:17"
+  },
+  {
+    "id": "CRS-0006",
+    "code": "CSE-221",
+    "title": "Data Structures",
+    "description": "Arrays, linked lists, stacks, queues, trees, graphs, hashing and their analysis.",
+    "credits": 3.0,
+    "departmentId": "DEP-0001",
+    "semesterId": "SEM-0002",
+    "teacherId": "USR-0002",
+    "section": "A",
+    "capacity": 40,
+    "policy": "OPEN",
+    "prerequisites": [
+      "CSE-111"
+    ],
+    "slots": [
+      {
+        "day": "SUNDAY",
+        "start": "10:00",
+        "end": "11:30",
+        "room": "Room 402"
+      },
+      {
+        "day": "TUESDAY",
+        "start": "10:00",
+        "end": "11:30",
+        "room": "Room 402"
+      }
+    ],
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "CRS-0007",
+    "code": "CSE-222",
+    "title": "Data Structures Lab",
+    "description": "Implementing data structures in C/C++.",
+    "credits": 1.5,
+    "departmentId": "DEP-0001",
+    "semesterId": "SEM-0002",
+    "teacherId": "USR-0002",
+    "section": "A",
+    "capacity": 40,
+    "policy": "OPEN",
+    "prerequisites": [
+      "CSE-112"
+    ],
+    "slots": [
+      {
+        "day": "WEDNESDAY",
+        "start": "14:00",
+        "end": "16:30",
+        "room": "Lab 3"
+      }
+    ],
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "CRS-0008",
+    "code": "CSE-223",
+    "title": "Object Oriented Programming",
+    "description": "Classes, objects, encapsulation, inheritance, polymorphism, abstraction, interfaces and exception handling in Java.",
+    "credits": 3.0,
+    "departmentId": "DEP-0001",
+    "semesterId": "SEM-0002",
+    "teacherId": "USR-0003",
+    "section": "A",
+    "capacity": 40,
+    "policy": "OPEN",
+    "prerequisites": [
+      "CSE-111"
+    ],
+    "slots": [
+      {
+        "day": "SUNDAY",
+        "start": "11:40",
+        "end": "13:10",
+        "room": "Room 305"
+      },
+      {
+        "day": "TUESDAY",
+        "start": "11:40",
+        "end": "13:10",
+        "room": "Room 305"
+      }
+    ],
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "CRS-0009",
+    "code": "CSE-224",
+    "title": "Object Oriented Programming Lab",
+    "description": "Java lab: building OOP projects step by step.",
+    "credits": 1.5,
+    "departmentId": "DEP-0001",
+    "semesterId": "SEM-0002",
+    "teacherId": "USR-0003",
+    "section": "A",
+    "capacity": 40,
+    "policy": "OPEN",
+    "prerequisites": [],
+    "slots": [
+      {
+        "day": "THURSDAY",
+        "start": "14:00",
+        "end": "16:30",
+        "room": "Lab 2"
+      }
+    ],
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "CRS-0010",
+    "code": "MAT-211",
+    "title": "Discrete Mathematics",
+    "description": "Logic, sets, relations, functions, combinatorics and graph theory.",
+    "credits": 3.0,
+    "departmentId": "DEP-0001",
+    "semesterId": "SEM-0002",
+    "teacherId": "USR-0004",
+    "section": "A",
+    "capacity": 40,
+    "policy": "OPEN",
+    "prerequisites": [],
+    "slots": [
+      {
+        "day": "MONDAY",
+        "start": "10:00",
+        "end": "11:30",
+        "room": "Room 210"
+      },
+      {
+        "day": "WEDNESDAY",
+        "start": "10:00",
+        "end": "11:30",
+        "room": "Room 210"
+      }
+    ],
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "CRS-0011",
+    "code": "ENG-201",
+    "title": "Technical Writing",
+    "description": "Writing reports, proposals and documentation.",
+    "credits": 2.0,
+    "departmentId": "DEP-0001",
+    "semesterId": "SEM-0002",
+    "teacherId": "USR-0005",
+    "section": "A",
+    "capacity": 40,
+    "policy": "OPEN",
+    "prerequisites": [
+      "ENG-101"
+    ],
+    "slots": [
+      {
+        "day": "MONDAY",
+        "start": "12:00",
+        "end": "13:30",
+        "room": "Room 110"
+      }
+    ],
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "CRS-0012",
+    "code": "CSE-231",
+    "title": "Digital Logic Design",
+    "description": "Boolean algebra, combinational and sequential circuits.",
+    "credits": 3.0,
+    "departmentId": "DEP-0001",
+    "semesterId": "SEM-0002",
+    "teacherId": "USR-0004",
+    "section": "A",
+    "capacity": 40,
+    "policy": "APPROVAL_REQUIRED",
+    "prerequisites": [],
+    "slots": [
+      {
+        "day": "MONDAY",
+        "start": "08:30",
+        "end": "09:50",
+        "room": "Room 220"
+      },
+      {
+        "day": "THURSDAY",
+        "start": "08:30",
+        "end": "09:50",
+        "room": "Room 220"
+      }
+    ],
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "CRS-0013",
+    "code": "CSE-241",
+    "title": "Computer Architecture",
+    "description": "Instruction sets, CPU design, memory hierarchy.",
+    "credits": 3.0,
+    "departmentId": "DEP-0001",
+    "semesterId": "SEM-0002",
+    "teacherId": "USR-0002",
+    "section": "A",
+    "capacity": 40,
+    "policy": "OPEN",
+    "prerequisites": [],
+    "slots": [
+      {
+        "day": "SUNDAY",
+        "start": "10:00",
+        "end": "11:30",
+        "room": "Room 404"
+      },
+      {
+        "day": "TUESDAY",
+        "start": "10:00",
+        "end": "11:30",
+        "room": "Room 404"
+      }
+    ],
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "CRS-0014",
+    "code": "CSE-311",
+    "title": "Database Systems",
+    "description": "Relational model, SQL, normalization, transactions.",
+    "credits": 3.0,
+    "departmentId": "DEP-0001",
+    "semesterId": "SEM-0002",
+    "teacherId": "USR-0003",
+    "section": "A",
+    "capacity": 40,
+    "policy": "OPEN",
+    "prerequisites": [
+      "CSE-221"
+    ],
+    "slots": [
+      {
+        "day": "THURSDAY",
+        "start": "10:00",
+        "end": "11:30",
+        "room": "Room 301"
+      }
+    ],
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "CRS-0015",
+    "code": "CSE-299",
+    "title": "Junior Design Project",
+    "description": "Team project with supervisor.",
+    "credits": 1.5,
+    "departmentId": "DEP-0001",
+    "semesterId": "SEM-0002",
+    "teacherId": "USR-0004",
+    "section": "A",
+    "capacity": 40,
+    "policy": "CLOSED",
+    "prerequisites": [],
+    "slots": [],
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "CRS-0016",
+    "code": "STA-201",
+    "title": "Probability and Statistics",
+    "description": "Probability, distributions, estimation and hypothesis testing.",
+    "credits": 3.0,
+    "departmentId": "DEP-0001",
+    "semesterId": "SEM-0002",
+    "teacherId": "USR-0004",
+    "section": "A",
+    "capacity": 40,
+    "policy": "OPEN",
+    "prerequisites": [],
+    "slots": [
+      {
+        "day": "SATURDAY",
+        "start": "10:00",
+        "end": "11:30",
+        "room": "Room 208"
+      }
+    ],
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  }
+]

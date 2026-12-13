@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ASG-0001",
+    "courseId": "CRS-0006",
+    "title": "Linked List Implementation",
+    "description": "Implement a singly and doubly linked list in C with insert, delete and search. Submit the GitHub link.",
+    "deadline": "2026-12-15T23:59",
+    "totalMarks": 10.0,
+    "attachmentUrl": null,
+    "published": true,
+    "createdBy": "USR-0002",
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ASG-0002",
+    "courseId": "CRS-0008",
+    "title": "Library Management System (OOP)",
+    "description": "Design a small library system in Java using at least one abstract class, one interface, inheritance and polymorphism. Submit the repository link and a class diagram.",
+    "deadline": "2026-12-17T23:59",
+    "totalMarks": 20.0,
+    "attachmentUrl": null,
+    "published": true,
+    "createdBy": "USR-0003",
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ASG-0003",
+    "courseId": "CRS-0010",
+    "title": "Problem Set 3 — Graph Theory",
+    "description": "Solve problems 1-12 from chapter 10.",
+    "deadline": "2026-12-19T23:59",
+    "totalMarks": 15.0,
+    "attachmentUrl": null,
+    "published": true,
+    "createdBy": "USR-0004",
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  },
+  {
+    "id": "ASG-0004",
+    "courseId": "CRS-0011",
+    "title": "Technical Report Draft",
+    "description": "First draft of your technical report (1500 words).",
+    "deadline": "2026-12-11T23:59",
+    "totalMarks": 20.0,
+    "attachmentUrl": null,
+    "published": true,
+    "createdBy": "USR-0005",
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  }
+]

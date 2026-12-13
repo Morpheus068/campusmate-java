@@ -1,0 +1,15 @@
+[
+  {
+    "id": "REM-0001",
+    "userId": "USR-0006",
+    "title": "Buy a new notebook for DS lab",
+    "notes": null,
+    "category": "PERSONAL",
+    "dueAt": "2026-12-14T18:00",
+    "completed": false,
+    "source": "MANUAL",
+    "sourceKey": null,
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  }
+]

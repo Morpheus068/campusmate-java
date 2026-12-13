@@ -1,0 +1,15 @@
+[
+  {
+    "id": "SET-0001",
+    "universityName": "CampusMate University",
+    "maxCredits": 21.0,
+    "minAttendancePercent": 75.0,
+    "aiDailyLimit": 50,
+    "aiPerMinuteLimit": 6,
+    "examReminderDays": 7,
+    "assignmentReminderDays": 3,
+    "automationEnabled": true,
+    "createdAt": "2026-12-13T19:55:17",
+    "updatedAt": "2026-12-13T19:55:17"
+  }
+]

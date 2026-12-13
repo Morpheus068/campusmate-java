@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · CampusMate</title>
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<main class="login-page">
+  <section class="login-side">
+    <div class="brand" style="padding:0">
+      <div class="brand-mark" style="background:#fff;color:#2563EB">C</div>
+      <div><div class="brand-name">CampusMate</div><div class="brand-sub" style="color:#DBE6FE">Your Campus, Your Academics, One Platform.</div></div>
+    </div>
+    <div>
+      <h1>Your whole semester, in one place.</h1>
+      <p>Courses, attendance, exams, assignments and results for students, teachers and administrators, with CampusMate AI to plan and take care of the busywork.</p>
+      <div class="login-week" aria-hidden="true">
+        <div><b>Sun</b>Data Structures<br>10:00</div>
+        <div><b>Mon</b>Discrete Math<br>10:00</div>
+        <div class="hot"><b>Tue</b>OOP midterm<br>11:40</div>
+        <div><b>Wed</b>DS Lab<br>14:00</div>
+        <div><b>Thu</b>OOP Lab<br>14:00</div>
+      </div>
+    </div>
+    <small style="color:#DBE6FE">Built with Java, a REST API and JSON file storage.</small>
+  </section>
+  <section class="login-form-wrap">
+    <form class="login-card" id="login-form" novalidate>
+      <h2>Sign in</h2>
+      <p class="muted">Use the account your university gave you.</p>
+      <div id="login-error" class="alert error hidden" role="alert"></div>
+      <div class="field"><label for="username">Username</label><input id="username" name="username" autocomplete="username" required></div>
+      <div class="field"><label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required></div>
+      <button class="btn btn-primary" style="width:100%" type="submit" id="login-btn">Sign in</button>
+      <div style="margin:12px 0;text-align:center;font-size:12px;color:#64748b">or</div>
+      <a class="btn" style="width:100%;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid #cbd5e1;background:#fff;color:#0f172a;text-decoration:none" href="/api/auth/google">
+        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5c-.3 1.5-1.1 2.7-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1C3.3 21.3 7.3 24 12 24z"/><path fill="#FBBC05" d="M5.3 14.3c-.2-.7-.4-1.5-.4-2.3s.1-1.6.4-2.3V6.6H1.3C.5 8.2 0 10 0 12s.5 3.8 1.3 5.4l4-3.1z"/><path fill="#EA4335" d="M12 4.7c1.8 0 3.3.6 4.6 1.8l3.4-3.4C17.9 1.2 15.2 0 12 0 7.3 0 3.3 2.7 1.3 6.6l4 3.1c.9-2.9 3.6-5 6.7-5z"/></svg>
+        Sign in with Google (@diu.edu.bd)
+      </a>
+      <div class="demo-accounts">
+        <p class="muted">Demo accounts (fill in with one click)</p>
+        <div class="row">
+          <button type="button" class="chip" data-demo="student:student123">Student</button>
+          <button type="button" class="chip" data-demo="teacher:teacher123">Teacher</button>
+          <button type="button" class="chip" data-demo="admin:admin123">Admin</button>
+        </div>
+      </div>
+    </form>
+  </section>
+</main>
+<script type="module" src="/js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "NTF-0001",
+    "userId": "USR-0006",
+    "type": "RESULT_PUBLISHED",
+    "title": "Results published",
+    "message": "Your Spring 2026 results are available.",
+    "link": "#/student/results",
+    "read": false,
+    "dedupeKey": null,
+    "createdAt": "2026-12-13T19:55:18",
+    "updatedAt": "2026-12-13T19:55:18"
+  }
+]
